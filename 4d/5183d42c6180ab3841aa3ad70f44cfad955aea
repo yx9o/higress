@@ -1,0 +1,24 @@
+plugins/wasm-go/extensions/ai-cache/util.go
+  s_5d6beb9cea6679::t_a624f0dfeb7c94 143,145-148,154-155
+  s_5d6beb9cea6679::t_7e6ca01715e5e5 156
+changes/ai-cache-sse-comments.md
+  s_5d6beb9cea6679::t_c805e6316bc005 1-22
+plugins/wasm-go/extensions/ai-cache/main_test.go
+  s_5d6beb9cea6679::t_a3613d5859bd75 933-970
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4d5183d42c6180ab3841aa3ad70f44cfad955aea",
+  "prompts": {},
+  "sessions": {
+    "s_5d6beb9cea6679": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a05fed-c8b6-7c83-b501-1a956d7a03bf",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yx9o <yangx_soft@163.com>"
+    }
+  }
+}
