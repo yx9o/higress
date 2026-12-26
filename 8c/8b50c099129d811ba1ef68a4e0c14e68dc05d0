@@ -1,0 +1,21 @@
+plugins/wasm-go/extensions/ai-proxy/test/gemini.go
+  s_5d6beb9cea6679::t_c6540092de2dcb 5,12,680-711
+plugins/wasm-go/extensions/ai-proxy/provider/gemini.go
+  s_5d6beb9cea6679::t_eba855aebe0eac 744-750,772,828
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8c8b50c099129d811ba1ef68a4e0c14e68dc05d0",
+  "prompts": {},
+  "sessions": {
+    "s_5d6beb9cea6679": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a05fed-c8b6-7c83-b501-1a956d7a03bf",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yx9o <yangx_soft@163.com>"
+    }
+  }
+}
