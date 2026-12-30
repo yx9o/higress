@@ -1,0 +1,32 @@
+plugins/wasm-go/extensions/ai-proxy/test/claude.go
+  s_5d6beb9cea6679::t_36a336cce16ee3 187-206
+plugins/wasm-go/extensions/ai-proxy/provider/model.go
+  s_5d6beb9cea6679::t_a74e1dadf77cf4 43-57,82
+plugins/wasm-go/extensions/ai-proxy/provider/model_test.go
+  s_b4322929df6c86::t_d0c434d128d037 31
+  s_5d6beb9cea6679::t_36a336cce16ee3 4,11-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d187bf333966c03a465d264c57e7ff7ee2ff1a6f",
+  "prompts": {},
+  "sessions": {
+    "s_5d6beb9cea6679": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a05fed-c8b6-7c83-b501-1a956d7a03bf",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yx9o <yangx_soft@163.com>"
+    },
+    "s_b4322929df6c86": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a225fa-caba-7110-bac7-973684e672f8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yx9o <yangx_soft@163.com>"
+    }
+  }
+}
