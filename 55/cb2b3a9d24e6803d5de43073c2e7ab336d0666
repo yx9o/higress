@@ -1,0 +1,29 @@
+plugins/wasm-go/extensions/ai-proxy/test/provider_wasm_smoke.go
+  s_5d6beb9cea6679::t_e2dbcfca4dab3b 165-178
+plugins/wasm-go/extensions/ai-proxy/provider/cohere_test.go
+  s_5d6beb9cea6679::t_e2dbcfca4dab3b 131
+  s_5d6beb9cea6679::t_70904461eeb0fa 39-79,107,109,122-130,132
+  s_5d6beb9cea6679::t_8a6e8ae5f0bb0f 133-134
+changes/ai-proxy-cohere-chat-history.md
+  s_5d6beb9cea6679::t_e2dbcfca4dab3b 23
+  s_5d6beb9cea6679::t_0c998b59ca477c 19-22
+plugins/wasm-go/extensions/ai-proxy/provider/cohere.go
+  s_5d6beb9cea6679::t_0c998b59ca477c 60,99,112-113,115-118,121-127,129-131,133-141,149,153,172-175
+  s_5d6beb9cea6679::t_e2dbcfca4dab3b 10,82-83,88-96,132
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "55cb2b3a9d24e6803d5de43073c2e7ab336d0666",
+  "prompts": {},
+  "sessions": {
+    "s_5d6beb9cea6679": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a05fed-c8b6-7c83-b501-1a956d7a03bf",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yx9o <yangx_soft@163.com>"
+    }
+  }
+}
